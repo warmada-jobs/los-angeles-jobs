@@ -1,6 +1,6 @@
 # Los Angeles Jobs
 
-Open roles in Los Angeles: 94 roles at 34 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=los-angeles).** Last updated 2026-11-28.
+Open roles in Los Angeles: 94 roles at 34 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=los-angeles).** Last updated 2026-11-29.
 
 All 94 are listed below. Browse the newest on [warmada.com/jobs/los-angeles](https://warmada.com/jobs/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles).
 
