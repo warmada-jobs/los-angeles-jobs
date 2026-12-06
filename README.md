@@ -1,6 +1,6 @@
 # Los Angeles Jobs
 
-Open roles in Los Angeles: 85 roles at 32 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=los-angeles).** Last updated 2026-12-05.
+Open roles in Los Angeles: 85 roles at 32 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=los-angeles).** Last updated 2026-12-06.
 
 All 85 are listed below. Browse the newest on [warmada.com/jobs/los-angeles](https://warmada.com/jobs/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles).
 
@@ -30,7 +30,7 @@ A bad listing? Email hello@warmada.com with the link.
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [General Matter](https://warmada.com/companies/general-matter?utm_source=github&utm_medium=list&utm_campaign=los-angeles) | Electrical Design Engineer, Manufacturing | Los Angeles, CA | Dec 4 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5500809008) · [Find the hiring manager](https://warmada.com/job/general-matter-electrical-design-engineer-manufacturing-aacc4e8d-aa89-4d14-ad4c-abaf66e10697?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
-| [GrayMatter Robotics](https://warmada.com/companies/graymatter-robotics?utm_source=github&utm_medium=list&utm_campaign=los-angeles) | Robotics Engineering Intern: Systems &amp; Applications - Winter '27 - January Start | Los Angeles - HQ | Nov 23 | [Apply](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b) · [Find the hiring manager](https://warmada.com/job/graymatter-robotics-robotics-engineering-intern-systems-and-applications-winter-d45a6fde-cf14-4e5b-b4d1-b7632bc9a266?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
+| GrayMatter Robotics | Robotics Engineering Intern: Systems &amp; Applications - Winter '27 - January Start | Los Angeles - HQ | Nov 23 | [Apply](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b) · [Find the hiring manager](https://warmada.com/job/graymatter-robotics-robotics-engineering-intern-systems-and-applications-winter-d45a6fde-cf14-4e5b-b4d1-b7632bc9a266?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
 | [General Matter](https://warmada.com/companies/general-matter?utm_source=github&utm_medium=list&utm_campaign=los-angeles) | Design Reliability Engineer (New Grad) | Los Angeles, CA | Nov 23 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5492316008) · [Find the hiring manager](https://warmada.com/job/general-matter-design-reliability-engineer-new-grad-2ec95be6-ae1d-4e12-88c3-ab036d4dce59?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
 
 ## Data (1)
@@ -98,7 +98,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Flexport](https://warmada.com/companies/flexport?utm_source=github&utm_medium=list&utm_campaign=los-angeles) | Technical Recruiter | Los Angeles, California, United States | Dec 2 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8432561) · [Find the hiring manager](https://warmada.com/job/flexport-technical-recruiter-ac9231f1-6623-4e90-adab-7b90d6f387f4?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
 | [Flexport](https://warmada.com/companies/flexport?utm_source=github&utm_medium=list&utm_campaign=los-angeles) | Recruiter | Chicago, Illinois, United States; Los Angeles, California, United States | Dec 2 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8432559) · [Find the hiring manager](https://warmada.com/job/flexport-recruiter-2c3544eb-5c9e-450f-9ff7-7a3afeac82ad?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
 | [sweetgreen](https://warmada.com/companies/sweetgreen?utm_source=github&utm_medium=list&utm_campaign=los-angeles) | Compensation and Benefits Manager | Los Angeles, CA | Dec 1 | [Apply](https://careers.sweetgreen.com/jobs/8434350?gh_jid=8434350) · [Find the hiring manager](https://warmada.com/job/sweetgreen-compensation-and-benefits-manager-91f51bfe-cbc2-4543-90fa-879b87fcbc56?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
-| [GrayMatter Robotics](https://warmada.com/companies/graymatter-robotics?utm_source=github&utm_medium=list&utm_campaign=los-angeles) | People Partner, Office Admin | Los Angeles - HQ | Nov 24 | [Apply](https://jobs.ashbyhq.com/graymatter-robotics/b7fe63c4-f1d4-40eb-8f06-3e51f387952a) · [Find the hiring manager](https://warmada.com/job/graymatter-robotics-people-partner-office-admin-1c335882-2270-4c0d-b6eb-4b4a9da30ae1?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
+| GrayMatter Robotics | People Partner, Office Admin | Los Angeles - HQ | Nov 24 | [Apply](https://jobs.ashbyhq.com/graymatter-robotics/b7fe63c4-f1d4-40eb-8f06-3e51f387952a) · [Find the hiring manager](https://warmada.com/job/graymatter-robotics-people-partner-office-admin-1c335882-2270-4c0d-b6eb-4b4a9da30ae1?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
 
 ## Legal & Compliance (6)
 
