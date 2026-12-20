@@ -1,10 +1,10 @@
 # Los Angeles Jobs
 
-Open roles in Los Angeles: 179 roles at 51 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=los-angeles).** Last updated 2026-12-19.
+Open roles in Los Angeles: 180 roles at 52 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=los-angeles).** Last updated 2026-12-20.
 
-All 179 are listed below. Browse the newest on [warmada.com/jobs/los-angeles](https://warmada.com/jobs/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles).
+All 180 are listed below. Browse the newest on [warmada.com/jobs/los-angeles](https://warmada.com/jobs/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles).
 
-**By role:** Software Engineering (38) · Hardware Engineering (18) · Data (1) · Product Management (5) · Design (6) · Marketing (6) · Sales (11) · Operations (13) · Finance (2) · HR & Recruiting (10) · Legal & Compliance (7) · Other (62)
+**By role:** Software Engineering (38) · Hardware Engineering (18) · Data (1) · Product Management (5) · Design (7) · Marketing (6) · Sales (11) · Operations (13) · Finance (2) · HR & Recruiting (10) · Legal & Compliance (7) · Other (62)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, Eightfold, Recruitee, Gem, Breezy, Teamtailor, BambooHR, Rippling and SmartRecruiters every day and keeps the postings that name a US location. A role is on this list when its posting names Los Angeles. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -92,10 +92,11 @@ A bad listing? Email hello@warmada.com with the link.
 | [Riot Games](https://warmada.com/companies/riot-games?utm_source=github&utm_medium=list&utm_campaign=los-angeles) | Senior Game Product Manager - Teamfight Tactics, Gameplay (Sets) | Los Angeles, USA | Dec 15 | [Apply](https://www.riotgames.com/en/work-with-us/job/8480127?gh_jid=8480127) · [Find the hiring manager](https://warmada.com/job/riot-games-senior-game-product-manager-teamfight-tactics-gameplay-sets-a7964330-ef3f-44ee-ad8e-5bf36500ba65?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
 | [Reddit](https://warmada.com/companies/reddit?utm_source=github&utm_medium=list&utm_campaign=los-angeles) | Senior Product Manager, GTM Automation | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | Dec 8 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8415027) · [Find the hiring manager](https://warmada.com/job/reddit-senior-product-manager-gtm-automation-3b59df61-22ea-4b9e-a469-ec7abbbd4a75?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
 
-## Design (6)
+## Design (7)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| Fama Technologies | Video Producer &amp; Creative Designer | Los Angeles, CA | Dec 18 | [Apply](https://jobs.ashbyhq.com/fama-technologies-inc/244e6753-82fb-4c9e-b8b5-5039b5dc1768) · [Find the hiring manager](https://warmada.com/job/fama-technologies-video-producer-and-creative-designer-eba1452d-ca14-4c01-ad0f-8c81cd99ad5c?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
 | [Riot Games](https://warmada.com/companies/riot-games?utm_source=github&utm_medium=list&utm_campaign=los-angeles) | Senior Game Designer, Competitive Systems - VALORANT | Los Angeles, USA; Mercer Island, USA | Dec 16 | [Apply](https://www.riotgames.com/en/work-with-us/job/8460955?gh_jid=8460955) · [Find the hiring manager](https://warmada.com/job/riot-games-senior-game-designer-competitive-systems-valorant-4c949dd7-8142-436e-91eb-aa4bce909613?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
 | [Riot Games](https://warmada.com/companies/riot-games?utm_source=github&utm_medium=list&utm_campaign=los-angeles) | Senior Game Designer, Characters - VALORANT | Los Angeles, USA; Mercer Island, USA | Dec 16 | [Apply](https://www.riotgames.com/en/work-with-us/job/8304778?gh_jid=8304778) · [Find the hiring manager](https://warmada.com/job/riot-games-senior-game-designer-characters-valorant-f66e52f3-ec95-4b93-8105-8b06f1a9628a?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
 | [Monks](https://warmada.com/companies/monks?utm_source=github&utm_medium=list&utm_campaign=los-angeles) | Embedded Production Designer - Culver City | Los Angeles | Dec 15 | [Apply](https://www.monks.com/careers/6251128004/job?gh_jid=6251128004) · [Find the hiring manager](https://warmada.com/job/monks-embedded-production-designer-culver-city-1fd1b203-c13d-4a28-8e96-d7031d8312f8?utm_source=github&utm_medium=list&utm_campaign=los-angeles) |
